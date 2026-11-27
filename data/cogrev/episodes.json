@@ -9,6 +9,18 @@
  },
  "episodes": [
   {
+   "id": "7aa222ba-e992-11f1-8ca5-335a8e3450a7",
+   "title": "AI:AM: Number Must Go Up? Christiano's Warning, Jensen's Return, GiveDirectly's Pitch for the Poor",
+   "date": "2026-11-26",
+   "duration": 7925,
+   "description": "In this episode, Nathan Labenz and Prakash Narayanan explore who is truly in control of artificial intelligence and what risk thresholds could justify proceeding toward superintelligence. Guests Nick Allardice of GiveDirectly, Tom Davidson of Forethought, and Mackenzie Arnold of the Institute for Law and AI examine unconditional cash transfers, the plausibility of an intelligence explosion, and the emerging legal frameworks for unpredictable agents. Analyzing Paul Christiano's takeover scenario alongside Jensen Huang's return to NVIDIA, the conversation confronts whether market pressures to maintain economic momentum make keeping frontier AI under control impossible.\n\nFor full show notes, links, and references, read the episode page:https://www.cognitiverevolution.ai/ai-am-number-must-go-up-christiano-s-warning-jensen-s-return-givedirectly-s-pitch-for-the-poor/\nSponsors:\n\nClaude: Claude is the AI collaborator built for problem solvers, extending your thinking across coding, modeling, and strategic workflows. Get started and discover Claude Pro at https://claude.ai/tcr\n\nOutSystems: OutSystems is the leading agentic systems platform, helping enterprises build, modernize, and operate mission-critical applications at the speed of AI. Learn more and start owning your agentic future at https://outsystems.com/tcr\n\nTasklet: Tasklet empowers your business with AI agents that connect to your tools and automate recurring workflows with no code required. Visit https://tasklet.ai and use code cog rev for $50 in free credits\n\nDeepgram: Deepgram understands words and context across STT, TTS, and voice agents to deliver better conversations at production scale. Learn more at https://deepgram.com/contextiseverything\n\nCHAPTERS:\n\n(00:00) Episode preview\n\n(07:40) GiveDirectly and unconditional cash (Part 1)\n\n(17:50) Sponsors: Claude | OutSystems\n\n(21:01) GiveDirectly and unconditional cash (Part 2)\n\n(27:01) The takeover scenario (Part 1)\n\n(29:47) Sponsors: Tasklet | Deepgram\n\n(31:57) The takeover scenario (Part 2)\n\n(43:40) Falsifiable safety hurdles\n\n(59:14) Hardening the world\n\n(01:09:39) Intelligence explosion plausibility\n\n(01:25:28) Jensen Huang and NVIDIA\n\n(01:36:54) Taiwan and chip geopolitics\n\n(01:45:33) Writing AI regulations\n\n(01:51:40) AI comprehension audits\n\n(02:02:04) Future society and alignment\n\n(02:07:02) Episode Outro\n\n(02:10:04) Outro\n\nPRODUCED BY:\n\nhttps://aipodcast.ing",
+   "audio": "https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP6212346507.mp3",
+   "link": "https://www.cognitiverevolution.ai/ai-am-number-must-go-up-christiano-s-warning-jensen-s-return-givedirectly-s-pitch-for-the-poor/",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/7aa222ba-e992-11f1-8ca5-335a8e3450a7/image/853456b0b839853f8fd6ef3f002de450.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "epnum": null,
+   "ytId": null
+  },
+  {
    "id": "e71d7d82-e57c-11f1-9d5f-b78cef15135a",
    "title": "Spend the Lead on Safety: Biden AI Advisors Ben Buchanan & Tantum Collins on the Fate of the World",
    "date": "2026-11-21",
