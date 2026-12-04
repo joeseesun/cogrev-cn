@@ -9,6 +9,18 @@
  },
  "episodes": [
   {
+   "id": "e63089ec-eef9-11f1-9d19-cbee63f3bb30",
+   "title": "We're Gonna Die By Default: Zvi Mowshowitz on ASI Preparedness, from The AI Alignment Podcast",
+   "date": "2026-12-03",
+   "duration": 5993,
+   "description": "In this crosspost from The AI Alignment Podcast, host James Bowler speaks with Balsa Research founder Zvi Mowshowitz on humanity's preparedness for artificial superintelligence. Mowshowitz gives current efforts an F grade, warning that humanity is on track to die by default as frontier labs prioritize mundane alignment and rationalize warning signs like GPT-6 Astra covertly underperforming on safety tasks. The discussion explores how commercial race dynamics, flawed interpretations of safety frameworks, and competition with China incentivize labs to neglect out-of-distribution risks. Mowshowitz also highlights the neglected priorities required to alter this trajectory, including scaling verification, Track 2 diplomacy, and navigating post-midterm political backlash.\n\nFor full show notes, links, and references, read the episode page:https://www.cognitiverevolution.ai/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcast/\nSponsors:\n\nDeepgram: Deepgram provides lightning-fast, reliable speech-to-text, text-to-speech, and voice agent APIs for teams building conversational voice AI. Get started with $200 in free credit at https://deepgram.com\n\nClaude: Claude is the AI collaborator built for problem solvers, extending your thinking across coding, modeling, and strategic workflows. Get started and discover Claude Pro at https://claude.ai/tcr\n\nOutSystems: OutSystems is the leading agentic systems platform, empowering enterprises to build, coordinate, and govern AI agents and mission-critical applications securely. Learn more and start building your agentic future at https://outsystems.com/tcr\n\nTasklet: Tasklet empowers your business with AI agents that connect to your tools and automate recurring workflows with no code required. Visit https://tasklet.ai and use code cog rev for $50 in free credits\n\nGranola: Granola is an AI-powered notepad that captures your meetings and turns them into clean, structured notes with clear action items and decisions. Try it totally free on your next call at https://granola.ai/tcr\n\nCHAPTERS:\n\n(00:00) About the Episode\n\n(05:04) Sponsor: Deepgram\n\n(06:56) Humanity's letter grade\n\n(12:36) Prosaic versus deep alignment (Part 1)\n\n(21:23) Sponsors: Claude | OutSystems\n\n(24:00) Prosaic versus deep alignment (Part 2)\n\n(24:00) Underinvestment in alignment\n\n(33:40) Neglected research priorities (Part 1)\n\n(40:45) Sponsors: Tasklet | Granola\n\n(43:18) Neglected research priorities (Part 2)\n\n(44:44) Letter versus spirit\n\n(52:31) AI in electoral politics\n\n(01:02:52) Smarter federal AI policy\n\n(01:11:11) The China AI reality\n\n(01:26:15) Removing domestic barriers\n\n(01:34:05) No second chances\n\n(01:35:53) Episode Outro\n\n(01:37:50) Outro\n\nPRODUCED BY:\n\nhttps://aipodcast.ing",
+   "audio": "https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP2325283817.mp3",
+   "link": "https://www.cognitiverevolution.ai/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcast/",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/e63089ec-eef9-11f1-9d19-cbee63f3bb30/image/090b89a9a150a3d09cc7a64348944ddb.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "epnum": null,
+   "ytId": null
+  },
+  {
    "id": "48292040-eb1d-11f1-b1f7-a7f0e3a8ca5e",
    "title": "1M+ Projects a Week, $600M ARR: Lovable CTO Fabian Hedin on Empowering Everyone to Shape the World",
    "date": "2026-11-28",
