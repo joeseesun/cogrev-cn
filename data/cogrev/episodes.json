@@ -9,6 +9,18 @@
  },
  "episodes": [
   {
+   "id": "be4b97b0-fb19-11f1-99d8-e7201fa254d1",
+   "title": "AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?",
+   "date": "2026-12-18",
+   "duration": 7080,
+   "description": "Hosts Nathan Labenz and Prakash Narayanan examine the frontiers of autonomous agent development with guests Daniel Miessler, Zach Lloyd, Scott Stephenson, and Tim Duignan. The conversations explore how open-source personal agents, automated software factories, sub-hundred-millisecond voice systems, and chemistry-trained models are reshaping technical infrastructure. The hosts also examine Anthropic's pervasive internal agent usage and review sworn statements from three fired OpenAI safety researchers alleging compromised standards. Facing growing human dependency on these watchful networks, they weigh external counterweights ranging from adversarial auditing to a structural Glass–Steagall for AI.\n\nFor full show notes, links, and references, read the episode page:https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/\nSponsor:\n\nTasklet: Tasklet empowers your business with AI agents that connect to your tools and automate recurring workflows with no code required. Visit https://tasklet.ai and use code cog rev for $50 in free credits\n\nCHAPTERS:\n\n(00:00) Episode highlights preview\n\n(05:11) Astra and task completion (Part 1)\n\n(16:06) Sponsor: Tasklet\n\n(17:44) Astra and task completion (Part 2)\n\n(18:08) Daniel Miessler on LifeOS\n\n(28:29) Software factories and risk\n\n(38:49) Voice driven computer use\n\n(45:57) The network knows you\n\n(01:00:36) Simulating protein folding dynamics\n\n(01:09:29) Anthropic internal agent report\n\n(01:19:35) Fired OpenAI researcher statements\n\n(01:33:49) Glass–Steagall for AI\n\n(01:53:22) Episode Outro\n\n(01:55:58) Outro\n\nPRODUCED BY:\n\nhttps://aipodcast.ing\n\nSOCIAL LINKS:\n\nWebsite: https://www.cognitiverevolution.ai\n\nTwitter (Podcast): https://x.com/cogrev_podcast\n\nTwitter (Nathan): https://x.com/labenz\n\nLinkedIn: https://linkedin.com/in/nathanlabenz/\n\nYoutube: https://youtube.com/@CognitiveRevolutionPodcast\n\nApple: https://podcasts.apple.com/de/podcast/the-cognitive-revolution-ai-builders-researchers-and/id1669813431\n\nSpotify: https://open.spotify.com/show/6yHyok3M3BjqzR0VB5MSyk",
+   "audio": "https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP7041237352.mp3",
+   "link": "https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/be4b97b0-fb19-11f1-99d8-e7201fa254d1/image/50b2ca86d0e0ccef202f3fc77966be07.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "epnum": null,
+   "ytId": null
+  },
+  {
    "id": "12d39272-f4a0-11f1-adf9-1f2b66ebb4b0",
    "title": "The Zero-Day Close: Rillet's Stephen Hedlund on Agentic ERP, Real-Time Books & Outcome Pricing",
    "date": "2026-12-15",
